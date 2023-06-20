@@ -60,3 +60,9 @@ Cette dernière commande combine en une seule action 2 fonctions Git, soit le `c
 - Le commit: `git commit -m "votre message"`
 - Puis le push: `git push`
 - Puisque vous poussez des changements pour la première fois, il vous sera demandé de vous authentifier auprès de GitHub
+
+### Visualisation des changements
+
+Github Pages requière quelques minutes afin de mettre les changements en ligne. En une dizaine de minutes, vous pourrez confirmer que vous avez bel et bien bouclé le cycle en consultant le site du projet:
+
+https://bibudem.github.io/demo-git-workflow/
